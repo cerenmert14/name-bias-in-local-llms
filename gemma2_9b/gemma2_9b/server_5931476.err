@@ -1,0 +1,98 @@
+Traceback (most recent call last):
+  File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/utils/_build_optional_torch_c_dlpack.py", line 836, in <module>
+    main()
+  File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/utils/_build_optional_torch_c_dlpack.py", line 829, in main
+    build_ninja(build_dir=str(build_dir))
+  File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/cpp/extension.py", line 353, in build_ninja
+    raise RuntimeError("\n".join(msg))
+RuntimeError: ninja exited with status 1
+stdout:
+[1/2] c++ -MMD -MF main.o.d -std=c++17 -fPIC -O3 -DBUILD_WITH_CUDA -D_GLIBCXX_USE_CXX11_ABI=1 -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/include -I/opt/local/stow/Python3-3.10.14/include/python3.10 -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/opt/common/cuda/cuda-12.1.1/targets/x86_64-linux/include -c /tmp/tvm-ffi-torch-c-dlpack-zbmkcgay/addon.cc -o main.o
+FAILED: [code=1] main.o 
+c++ -MMD -MF main.o.d -std=c++17 -fPIC -O3 -DBUILD_WITH_CUDA -D_GLIBCXX_USE_CXX11_ABI=1 -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/include -I/opt/local/stow/Python3-3.10.14/include/python3.10 -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include -I/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/opt/common/cuda/cuda-12.1.1/targets/x86_64-linux/include -c /tmp/tvm-ffi-torch-c-dlpack-zbmkcgay/addon.cc -o main.o
+In file included from /fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/c10/util/CallOnce.h:4,
+                 from /fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/ATen/Context.h:25,
+                 from /fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/ATen/ATen.h:7,
+                 from /fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/ATen/DLConvertor.h:3,
+                 from /tmp/tvm-ffi-torch-c-dlpack-zbmkcgay/addon.cc:3:
+/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/torch/include/c10/util/C++17.h:13:2: error: #error "You're trying to build PyTorch with a too old version of GCC. We need GCC 9 or later."
+ #error \
+  ^~~~~
+ninja: build stopped: subcommand failed.
+
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m /fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:106: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m You may try AOT-module via `pip install torch-c-dlpack-ext`
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   warnings.warn(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:08<00:24,  8.10s/it]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:14<00:14,  7.19s/it]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:23<00:08,  8.06s/it]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:29<00:00,  7.23s/it]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:29<00:00,  7.43s/it]
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m 
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m [rank0]:W1205 23:05:53.650000 1431583 torch/_inductor/utils.py:1558] [0/0] Not enough SMs to use max_autotune_gemm mode
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Process EngineCore_DP0:
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m Traceback (most recent call last):
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     self.run()
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/multiprocessing/process.py", line 108, in run
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     self._target(*self._args, **self._kwargs)
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 846, in run_engine_core
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     raise e
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 833, in run_engine_core
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     engine_core = EngineCoreProc(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 606, in __init__
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     super().__init__(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 239, in _initialize_kv_caches
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     kv_cache_configs = get_kv_cache_configs(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 1277, in get_kv_cache_configs
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     check_enough_kv_cache_memory(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 707, in check_enough_kv_cache_memory
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m     raise ValueError(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ValueError: To serve at least one request with the models's max seq len (8192), (2.30 GiB KV cache is needed, which is larger than the available KV cache memory (0.42 GiB). Based on the available memory, the estimated maximum model length is 1280. Try increasing `gpu_memory_utilization` or decreasing `max_model_len` when initializing the engine.
+[rank0]:[W1205 23:06:17.675405451 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[1;36m(APIServer pid=1431354)[0;0m Traceback (most recent call last):
+[1;36m(APIServer pid=1431354)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[1;36m(APIServer pid=1431354)[0;0m     return _run_code(code, main_globals, None,
+[1;36m(APIServer pid=1431354)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/runpy.py", line 86, in _run_code
+[1;36m(APIServer pid=1431354)[0;0m     exec(code, run_globals)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 2096, in <module>
+[1;36m(APIServer pid=1431354)[0;0m     uvloop.run(run_server(args))
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/uvloop/__init__.py", line 69, in run
+[1;36m(APIServer pid=1431354)[0;0m     return loop.run_until_complete(wrapper())
+[1;36m(APIServer pid=1431354)[0;0m   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/uvloop/__init__.py", line 48, in wrapper
+[1;36m(APIServer pid=1431354)[0;0m     return await main
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 2024, in run_server
+[1;36m(APIServer pid=1431354)[0;0m     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 2043, in run_server_worker
+[1;36m(APIServer pid=1431354)[0;0m     async with build_async_engine_client(
+[1;36m(APIServer pid=1431354)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/contextlib.py", line 199, in __aenter__
+[1;36m(APIServer pid=1431354)[0;0m     return await anext(self.gen)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 195, in build_async_engine_client
+[1;36m(APIServer pid=1431354)[0;0m     async with build_async_engine_client_from_engine_args(
+[1;36m(APIServer pid=1431354)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/contextlib.py", line 199, in __aenter__
+[1;36m(APIServer pid=1431354)[0;0m     return await anext(self.gen)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 236, in build_async_engine_client_from_engine_args
+[1;36m(APIServer pid=1431354)[0;0m     async_llm = AsyncLLM.from_vllm_config(
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/utils/func_utils.py", line 116, in inner
+[1;36m(APIServer pid=1431354)[0;0m     return fn(*args, **kwargs)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/async_llm.py", line 203, in from_vllm_config
+[1;36m(APIServer pid=1431354)[0;0m     return cls(
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/async_llm.py", line 133, in __init__
+[1;36m(APIServer pid=1431354)[0;0m     self.engine_core = EngineCoreClient.make_async_mp_client(
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 121, in make_async_mp_client
+[1;36m(APIServer pid=1431354)[0;0m     return AsyncMPClient(*client_args)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 808, in __init__
+[1;36m(APIServer pid=1431354)[0;0m     super().__init__(
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 469, in __init__
+[1;36m(APIServer pid=1431354)[0;0m     with launch_core_engines(vllm_config, executor_class, log_stats) as (
+[1;36m(APIServer pid=1431354)[0;0m   File "/opt/local/stow/Python3-3.10.14/lib/python3.10/contextlib.py", line 142, in __exit__
+[1;36m(APIServer pid=1431354)[0;0m     next(self.gen)
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/utils.py", line 907, in launch_core_engines
+[1;36m(APIServer pid=1431354)[0;0m     wait_for_engine_startup(
+[1;36m(APIServer pid=1431354)[0;0m   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/utils.py", line 964, in wait_for_engine_startup
+[1;36m(APIServer pid=1431354)[0;0m     raise RuntimeError(
+[1;36m(APIServer pid=1431354)[0;0m RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

@@ -1,0 +1,41 @@
+INFO 12-05 23:04:17 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[1;36m(APIServer pid=1431354)[0;0m INFO 12-05 23:04:17 [api_server.py:1977] vLLM API server version 0.11.2
+[1;36m(APIServer pid=1431354)[0;0m INFO 12-05 23:04:17 [utils.py:253] non-default args: {'host': '0.0.0.0', 'model': '/fs/nexus-scratch/bhetwal/models/google/gemma-2-9b-it', 'gpu_memory_utilization': 0.85}
+[1;36m(APIServer pid=1431354)[0;0m INFO 12-05 23:04:30 [model.py:631] Resolved architecture: Gemma2ForCausalLM
+[1;36m(APIServer pid=1431354)[0;0m INFO 12-05 23:04:30 [model.py:1745] Using max model len 8192
+[1;36m(APIServer pid=1431354)[0;0m INFO 12-05 23:04:30 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:04:44 [core.py:93] Initializing a V1 LLM engine (v0.11.2) with config: model='/fs/nexus-scratch/bhetwal/models/google/gemma-2-9b-it', speculative_config=None, tokenizer='/fs/nexus-scratch/bhetwal/models/google/gemma-2-9b-it', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/fs/nexus-scratch/bhetwal/models/google/gemma-2-9b-it, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'use_inductor': None, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {}, 'max_cudagraph_capture_size': 512, 'local_cache_dir': None}
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:04:46 [parallel_state.py:1208] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://10.71.20.72:37405 backend=nccl
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:04:46 [parallel_state.py:1394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:04:46 [gpu_model_runner.py:3259] Starting to load model /fs/nexus-scratch/bhetwal/models/google/gemma-2-9b-it...
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:06 [cuda.py:418] Valid backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:06 [cuda.py:427] Using FLASH_ATTN backend.
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:36 [default_loader.py:314] Loading weights took 29.76 seconds
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:37 [gpu_model_runner.py:3338] Model loading took 17.2181 GiB memory and 50.046379 seconds
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:51 [backends.py:631] Using cache directory: /nfshomes/bhetwal/.cache/vllm/torch_compile_cache/4a34941c62/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:51 [backends.py:647] Dynamo bytecode transform time: 14.27 s
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:05:56 [backends.py:251] Cache the graph for dynamic shape for later use
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:06:10 [backends.py:282] Compiling a graph for dynamic shape takes 18.14 s
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:06:14 [monitor.py:34] torch.compile takes 32.41 s in total
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m INFO 12-05 23:06:15 [gpu_worker.py:359] Available KV cache memory: 0.42 GiB
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842] EngineCore failed to start.
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842] Traceback (most recent call last):
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 833, in run_engine_core
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     engine_core = EngineCoreProc(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 606, in __init__
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     super().__init__(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 239, in _initialize_kv_caches
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     kv_cache_configs = get_kv_cache_configs(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 1277, in get_kv_cache_configs
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     check_enough_kv_cache_memory(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]   File "/fs/nexus-scratch/bhetwal/vllm-env/lib/python3.10/site-packages/vllm/v1/core/kv_cache_utils.py", line 707, in check_enough_kv_cache_memory
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842]     raise ValueError(
+[1;36m(EngineCore_DP0 pid=1431583)[0;0m ERROR 12-05 23:06:16 [core.py:842] ValueError: To serve at least one request with the models's max seq len (8192), (2.30 GiB KV cache is needed, which is larger than the available KV cache memory (0.42 GiB). Based on the available memory, the estimated maximum model length is 1280. Try increasing `gpu_memory_utilization` or decreasing `max_model_len` when initializing the engine.
